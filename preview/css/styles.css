@@ -369,3 +369,4 @@ p  { margin: 0 0 1em; }
 
 /* Our Story */
 .pull-quote { margin: 2.25rem 0 0; padding: 1.25rem 0 0 1.5rem; border-left: 6px solid var(--yellow); font-family: var(--font-head); font-weight: 800; font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.25; color: var(--navy); }
+@media (max-width: 880px) { .trust ul { justify-content: center; } }
