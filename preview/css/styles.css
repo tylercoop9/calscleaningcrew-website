@@ -213,7 +213,7 @@ p  { margin: 0 0 1em; }
 
 /* ---------- Trust strip ---------- */
 .trust { background: var(--yellow); border-block: 3px solid var(--navy); }
-.trust ul { list-style: none; margin: 0; padding: 1.1rem 0; display: flex; flex-wrap: wrap; justify-content: space-around; gap: .75rem 2rem; }
+.trust ul { list-style: none; margin: 0 auto; padding: 1.1rem 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; }
 .trust li { font-weight: 700; display: flex; align-items: center; gap: .5rem; }
 .trust li::before { content: "★"; color: var(--blue); }
 
@@ -353,3 +353,19 @@ p  { margin: 0 0 1em; }
 .jobber-embed { background: var(--white); border: 3px solid var(--navy); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1rem; min-height: 200px; }
 .jobber-embed iframe { width: 100%; border: 0; }
 .photo { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 35%; border: 3px solid var(--navy); border-radius: var(--radius); box-shadow: var(--shadow); }
+
+/* C6 Group credit */
+.c6-credit { display: block; margin-top: .35rem; color: #9FB0C8; }
+.c6-credit a { display: inline-flex; align-items: center; gap: .35rem; font-weight: 700; color: var(--cream); vertical-align: middle; }
+.c6-credit .c6-badge { background: var(--white); color: #002B5C; padding: .2rem .65rem .2rem .35rem; border-radius: 999px; margin-left: .3rem; font-family: Georgia, "Times New Roman", serif; letter-spacing: .02em; text-decoration: none; }
+.c6-credit .c6-badge:hover { color: #002B5C; box-shadow: 0 0 0 2px var(--yellow); }
+.c6-credit img { height: 22px; width: auto; display: inline-block; }
+
+/* Tagline */
+.tagline { display: block; font-family: var(--font-head); font-style: italic; font-weight: 600; font-size: 1.1rem; color: var(--blue); margin: 0 0 .9rem; }
+.page-hero .kicker + .tagline { margin-top: -.4rem; }
+.footer-tagline { font-family: var(--font-head); font-style: italic; color: var(--yellow); margin-bottom: .6rem; }
+.topbar .container > span:first-child { font-style: italic; }
+
+/* Our Story */
+.pull-quote { margin: 2.25rem 0 0; padding: 1.25rem 0 0 1.5rem; border-left: 6px solid var(--yellow); font-family: var(--font-head); font-weight: 800; font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.25; color: var(--navy); }
