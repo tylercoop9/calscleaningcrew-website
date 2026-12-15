@@ -4,9 +4,10 @@ Static HTML/CSS/JS starter built by C6 Group from the client intake questionnair
 Open the folder in VS Code and preview `index.html` (the Live Server extension works well).
 
 ## Pages
-index, services, residential (includes deep cleaning and move-in/move-out), commercial,
-post-construction, short-term-rentals, about (owner bios), service-areas, contact (quote), privacy.
-careers.html is kept for later but is not linked from the menu or footer.
+index, residential (includes deep cleaning and move-in/move-out), commercial, post-construction,
+short-term-rentals, event-cleaning, add-on-services, about (story, photo, bios), careers (Join Our Team),
+privacy, terms, service-areas, contact (Jobber quote form).
+The policy pages are generated from the client's Word documents (effective December 14, 2026).
 
 Header, footer and nav are repeated in every page. If you change one, change them all
 (or move to WordPress / a template system for the full build).
@@ -25,7 +26,10 @@ Header, footer and nav are repeated in every page. If you change one, change the
 - [x] Business hours (contact.html, footer)
 - [x] Insurance and bonding confirmed
 - [ ] Confirm "What's included" checklists on each service page with the owners
-- [ ] Privacy policy, terms of use, cookie consent (before Meta Pixel)
+- [x] Privacy policy and terms & conditions (client-supplied)
+- [ ] Cookie consent (before Meta Pixel); privacy policy names Google Analytics/Ads only
+- [ ] Service page content for all six services (client sending separately)
+- [ ] Employment application form (careers.html)
 - [ ] GA4, Search Console, favicon, social share image
 
 ## Brand

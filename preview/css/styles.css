@@ -370,3 +370,34 @@ p  { margin: 0 0 1em; }
 /* Our Story */
 .pull-quote { margin: 2.25rem 0 0; padding: 1.25rem 0 0 1.5rem; border-left: 6px solid var(--yellow); font-family: var(--font-head); font-weight: 800; font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.25; color: var(--navy); }
 @media (max-width: 880px) { .trust ul { justify-content: center; } }
+
+/* Services grid (home) */
+.svc-grid { max-width: 1080px; margin-inline: auto; }
+.svc-card { padding: 1.5rem 1.5rem 1.35rem; }
+.svc-head { display: flex; align-items: center; gap: .9rem; margin-bottom: 1rem; }
+.svc-head h3 { margin: 0; font-size: 1.3rem; line-height: 1.12; }
+.svc-icon { flex: none; width: 3.1rem; height: 3.1rem; border-radius: 10px; background: var(--yellow); color: var(--navy); display: grid; place-items: center; }
+.svc-icon svg { width: 1.75rem; height: 1.75rem; }
+.svc-list { margin-bottom: 1.25rem; }
+.svc-list li { padding: .3rem 0 .3rem 1.6rem; border-bottom: 0; font-size: .97rem; color: var(--navy); }
+.svc-list li::before { top: .3rem; }
+.svc-cta { margin-top: 3rem; }
+.svc-cta-line { display: flex; align-items: center; gap: 1.25rem; justify-content: center; font-family: var(--font-head); font-style: italic; font-size: clamp(1.1rem, 2.4vw, 1.35rem); color: var(--navy); margin-bottom: 1.25rem; }
+.svc-cta-line::before, .svc-cta-line::after { content: ""; flex: 0 1 90px; height: 2px; background: var(--yellow); }
+@media (max-width: 640px) { .svc-cta-line::before, .svc-cta-line::after { display: none; } }
+
+/* About: story with photo */
+.story { display: grid; grid-template-columns: 1.25fr .85fr; gap: 3.5rem; align-items: start; }
+.story-photo { margin: 0; position: sticky; top: 130px; }
+.story-photo figcaption { margin-top: 1.75rem; font-weight: 600; font-size: .9rem; color: var(--blue); text-align: center; }
+.photo--portrait { aspect-ratio: auto; }
+@media (max-width: 880px) { .story { grid-template-columns: 1fr; } .story-photo { position: static; order: -1; max-width: 460px; } }
+
+/* Nav: highlight About dropdown on its pages */
+.nav button.nav-link[data-current="true"] { background: var(--yellow); }
+
+/* Policy pages */
+.effective { font-weight: 600; color: var(--blue); margin: 0; }
+.policy h2 { font-size: 1.45rem; margin-top: 2.5rem; padding-top: 1.25rem; border-top: 2px solid var(--yellow); }
+.policy ul { padding-left: 1.25rem; }
+.policy li { margin-bottom: .35rem; }
