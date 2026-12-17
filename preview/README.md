@@ -4,9 +4,8 @@ Static HTML/CSS/JS starter built by C6 Group from the client intake questionnair
 Open the folder in VS Code and preview `index.html` (the Live Server extension works well).
 
 ## Pages
-index, residential (includes deep cleaning and move-in/move-out), commercial, post-construction,
-short-term-rentals, event-cleaning, add-on-services, about (story, photo, bios), careers (Join Our Team),
-privacy, terms, service-areas, contact (Jobber quote form).
+index, services (all services on one page, with jump links), about (story, photo, bios),
+careers (Join Our Team), privacy, terms, service-areas, contact (Jobber quote form).
 The policy pages are generated from the client's Word documents (effective December 14, 2026).
 
 Header, footer and nav are repeated in every page. If you change one, change them all
@@ -17,18 +16,17 @@ Header, footer and nav are repeated in every page. If you change one, change the
 - [x] Owner bios (about.html)
 - [x] Our Story (about.html) and tagline
 - [x] Home hero photo (images/hero.jpg)
-- [ ] Service page photos
 - [x] Jobber request form embed (contact.html#quote)
-- [ ] Jobber Client Hub login URL (top bar + contact)
+- [x] Jobber Client Hub login link (top bar + contact)
 - [x] Google review link (index.html)
 - [ ] Show real Google reviews once they come in
 - [x] Google Map embed (service-areas.html)
 - [x] Business hours (contact.html, footer)
 - [x] Insurance and bonding confirmed
-- [ ] Confirm "What's included" checklists on each service page with the owners
 - [x] Privacy policy and terms & conditions (client-supplied)
 - [ ] Cookie consent (before Meta Pixel); privacy policy names Google Analytics/Ads only
-- [ ] Service page content for all six services (client sending separately)
+- [x] Services page content (client document, 12/17)
+- [ ] Detailed descriptions for Event Cleaning and Add-On Services
 - [ ] Employment application form (careers.html)
 - [ ] GA4, Search Console, favicon, social share image
 
