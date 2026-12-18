@@ -26,7 +26,7 @@ Header, footer and nav are repeated in every page. If you change one, change the
 - [x] Privacy policy and terms & conditions (client-supplied)
 - [ ] Cookie consent (before Meta Pixel); privacy policy names Google Analytics/Ads only
 - [x] Services page content (client document, 12/17)
-- [ ] Detailed descriptions for Event Cleaning and Add-On Services
+- [x] Event Cleaning and Add-On Services content (client document, 12/18)
 - [ ] Employment application form (careers.html)
 - [ ] GA4, Search Console, favicon, social share image
 
